@@ -48,8 +48,8 @@ public class Main {
         int salary2 = 29000;
         int total2 = 0;
         for (int i = 1; i <= 12; i = i + 1) {
-            total2 = total2 + total2 /100;
             total2 = total2 + salary2;
+            total2 = total2 + total2 /100;
             System.out.println("Месяц " + i + ", сумма накоплений равна " + total2 + " рублей");
         }
         //Task10
